@@ -1,0 +1,63 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# next.js
+.next/
+out/
+build/
+dist/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# local env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+
+# logs
+*.log
+logs/
+
+# bun
+bun.lockb
+
+# 仓库内嵌文档与原始资源（部署不需要）
+.42cog/
+.claude/
+spec/
+chat/
+notes/
+source/
+verify-output.json
+verify-output-2.json
+QUICKSTART.md
+README.md
+CLAUDE.md
